@@ -124,7 +124,7 @@
 .discern-ng { background: #fbeede; border: 1.5px solid #edd0a6; }
 .discern-col-head { font-weight: 700; display: flex; align-items: center; gap: 6px; font-size: 0.98rem; }
 .discern-ok .discern-col-head { color: var(--sprout-deep); }
-.discern-ng .discern-col-head { color: #b5651d; }
+.discern-ng .discern-col-head { color: #8f4f16; }
 .discern-col-hint { font-size: 0.83rem; color: var(--ink-soft); margin-top: 6px; line-height: 1.7; }
 .discern-table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--line); }
 .discern-table { border-collapse: collapse; width: 100%; font-size: 0.86rem; background: var(--paper-card); }
